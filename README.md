@@ -67,3 +67,6 @@ Nota: En el repositorio estoy trabajando con una memoria RAM de 5G, pero facilme
 
 <img width="1920" height="991" alt="image" src="https://github.com/user-attachments/assets/e9071690-312c-487d-903d-6f3f58eed7e2" />
 
+![WhatsApp Image 2026-04-13 at 10 20 05](https://github.com/user-attachments/assets/44657f87-335b-4ebd-bbdf-51a064f0e71c)
+
+
