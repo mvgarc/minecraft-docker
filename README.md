@@ -38,8 +38,16 @@ tcp://0.tcp.ngrok.io:12345
 # Configuración
 ```bash
     Tipo: Vainilla
-    RAM: 1GB
+    RAM: 5G
 ```
+Nota: En el repositorio estoy trabajando con una memoria RAM de 5G, pero facilmente puedes trabajar con 2G. Además, el Tipo de servidor lo puedes configurar a tu gusto:
+
+```bash
+     VANILLA → ligero
+     SPIGOT / PAPER → un poco más pesado
+     MODS → mucho más pesado
+```
+
 # Requisitos
 - Docker
 - Docker Compose
