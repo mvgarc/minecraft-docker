@@ -10,6 +10,7 @@ services:
       EULA: "TRUE"
       MEMORY: "5G"
       TYPE: "VANILLA"
+      ONLINE_MODE: "FALSE"
       MOTD: "Daniela's Minecraft Server"
     volumes:
       - ./data:/data
